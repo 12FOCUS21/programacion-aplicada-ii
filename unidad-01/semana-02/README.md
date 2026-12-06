@@ -2,7 +2,7 @@
 
 ## Ejemplo del profesor · HTML y selectores CSS
 
-[Ver en la web](https://12focus21.github.io/Programacion-AplicadaII/unidad-01/semana-02/profesor/) · [Código HTML](profesor/index.html) · [CSS comentado](profesor/style.css)
+[Ver en la web](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-02/profesor/) · [Código HTML](profesor/index.html) · [CSS comentado](profesor/style.css)
 
 Las páginas `index.html`, `historia.html` y `registro.html` comparten `style.css`.
 

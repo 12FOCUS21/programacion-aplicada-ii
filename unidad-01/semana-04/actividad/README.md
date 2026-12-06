@@ -1,11 +1,13 @@
 # Modo Noche
 
-**[Ver la actividad en GitHub Pages](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-04/actividad/)** · [Repositorio independiente de Modo Noche](https://github.com/12FOCUS21/STARTUP-modo-noche)
+**[Ver la actividad en GitHub Pages](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-04/actividad/)** · [Sitio independiente de Modo Noche](https://github.com/12FOCUS21/modo-noche)
 
 - **Estudiante:** Carrasco Burga Jesús David
 - **Asignatura:** Programación Aplicada II
 
 Modo Noche presenta una startup ficticia de accesorios para el descanso, como lentes rojos, antifaces y lámparas de luz tenue. El sitio tiene tres páginas: **Inicio**, **Catálogo** y **Contacto**.
+
+Esta copia se conserva como evidencia del trabajo de la semana 4. El [repositorio independiente](https://github.com/12FOCUS21/modo-noche) es la versión de referencia para mostrar el proyecto; el código del sitio es el mismo.
 
 ## Estructura del sitio
 

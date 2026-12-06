@@ -4,18 +4,20 @@ Repositorio de aprendizaje de **Programación Aplicada II**, organizado por unid
 
 ## Visualizar los ejercicios
 
-**[Abrir el índice web](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/)** · [Explorar el código](unidad-01/)
+**[Abrir el índice web](https://12focus21.github.io/programacion-aplicada-ii/)** · [Explorar el código](unidad-01/)
 
 ## Unidad 1 · HTML, CSS y Bootstrap
 
 | Semana | Material | Código | Vista web |
 | --- | --- | --- | --- |
 | 1 | Ejemplo simple del profesor | Pendiente de identificar el archivo original | Pendiente |
-| 1 | Actividad: Alan Turing (biografía, aportes y contacto) | [Actividad](unidad-01/semana-01/actividad/) | [Ver actividad](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-01/actividad/) |
-| 2 | Ejemplo del profesor: HTML, historia y registro; selectores CSS | [Profesor](unidad-01/semana-02/profesor/) | [Ver ejemplo](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-02/profesor/) |
-| 3 | Laboratorio de Bootstrap 5: rejilla, tarjetas, horarios y modal | [Laboratorio](unidad-01/semana-03/) | [Ver página del curso](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-03/lab/curso.html) |
-| 4 | Material de clase: presentación de Bootstrap 5 | [PDF compartido en clase](unidad-01/semana-04/profesor/1.%20Bootstrap.pdf) | [Abrir PDF](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-04/profesor/1.%20Bootstrap.pdf) |
-| 4 | Actividad: Modo Noche, sitio de accesorios para el descanso | [Actividad](unidad-01/semana-04/actividad/) | [Ver página web](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-04/actividad/) |
+| 1 | Actividad: Alan Turing (biografía, aportes y contacto) | [Actividad](unidad-01/semana-01/actividad/) | [Ver actividad](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-01/actividad/) |
+| 2 | Ejemplo del profesor: HTML, historia y registro; selectores CSS | [Profesor](unidad-01/semana-02/profesor/) | [Ver ejemplo](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-02/profesor/) |
+| 3 | Laboratorio de Bootstrap 5: rejilla, tarjetas, horarios y modal | [Laboratorio](unidad-01/semana-03/) | [Ver página del curso](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-03/lab/curso.html) |
+| 4 | Material de clase: presentación de Bootstrap 5 | [PDF compartido en clase](unidad-01/semana-04/profesor/1.%20Bootstrap.pdf) | [Abrir PDF](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-04/profesor/1.%20Bootstrap.pdf) |
+| 4 | Actividad: Modo Noche, sitio de accesorios para el descanso | [Actividad](unidad-01/semana-04/actividad/) | [Ver página web](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-04/actividad/) |
+
+La actividad de **Modo Noche** se conserva aquí como entrega académica. El [repositorio independiente](https://github.com/12FOCUS21/modo-noche) presenta el mismo sitio como proyecto de referencia, con una [demo pública](https://12focus21.github.io/modo-noche/); no son dos proyectos distintos.
 
 ### Temas para repasar en la semana 2
 

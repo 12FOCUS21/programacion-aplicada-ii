@@ -8,10 +8,12 @@ Presentación compartida en clase: introducción a Bootstrap, uso de archivos lo
 
 ## Actividad · Modo Noche
 
-**[Ver la página web](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-04/actividad/)** · [Explorar los archivos](actividad/) · [Leer la descripción](actividad/README.md)
+**[Ver la página web](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-04/actividad/)** · [Explorar los archivos](actividad/) · [Leer la descripción](actividad/README.md)
 
 Sitio de una startup ficticia de accesorios para el descanso. Incluye una portada, un catálogo de productos y un formulario de contacto demostrativo. Está hecho con HTML5 y Bootstrap 5.3.9 local; utiliza un script breve para mostrar una vista previa del correo, pero no envía ni almacena información. Las imágenes y los precios son referenciales.
 
 La actividad y el material de clase se mantienen en carpetas distintas para distinguir el trabajo del estudiante del material compartido por el profesor.
+
+La misma actividad se presenta también como [sitio independiente de Modo Noche](https://github.com/12FOCUS21/modo-noche). Esta copia se conserva dentro del curso para consultar el trabajo de la semana 4.
 
 [Volver al índice](../../README.md)

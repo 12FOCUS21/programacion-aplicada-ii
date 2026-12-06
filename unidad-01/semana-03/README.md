@@ -2,7 +2,7 @@
 
 ## Laboratorio · Bootstrap 5
 
-[Ver la página del curso](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-03/lab/curso.html) · [Ver la demo con CDN](https://12focus21.github.io/PA_II_Carrasco_Burga_JesusD/unidad-01/semana-03/lab/index.html)
+[Ver la página del curso](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-03/lab/curso.html) · [Ver la demo con CDN](https://12focus21.github.io/programacion-aplicada-ii/unidad-01/semana-03/lab/index.html)
 
 - [`curso.html`](lab/curso.html) carga Bootstrap 5.3.9 desde archivos locales. Se puede abrir sin conexión; los horarios y cupos son ejemplos estáticos.
 - [`index.html`](lab/index.html) muestra la carga del CSS de Bootstrap mediante jsDelivr. Necesita conexión para aplicar los estilos y usa `integrity` para comprobar el archivo descargado.
