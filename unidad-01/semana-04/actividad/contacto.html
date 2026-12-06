@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto | Modo Noche</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-body-tertiary d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-md bg-black border-bottom border-secondary py-3" data-bs-theme="dark" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Modo Noche</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto pt-2 pt-md-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link active fw-semibold" href="contacto.html" aria-current="page">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5 flex-grow-1">
+        <div class="row g-4">
+            <section class="col-lg-5">
+                <div class="bg-primary-subtle text-primary-emphasis border border-primary-subtle rounded-4 p-4">
+                    <p class="small text-uppercase fw-bold mb-2">Contacto</p>
+                    <h1 class="display-5 fw-bold">Consulta por un accesorio</h1>
+                    <p class="lead">Registra tu interés y mira la vista previa del correo de confirmación.</p>
+                    <p id="aviso"><strong>Modo demostración:</strong> usa datos ficticios. No se envían correos ni se guardan tus datos.</p>
+                    <a class="btn btn-outline-primary" href="catalogo.html">Volver al catálogo</a>
+                </div>
+            </section>
+
+            <div class="col-lg-7">
+                <section class="card border-0 shadow-sm rounded-4">
+                    <div class="card-body p-4">
+                        <h2 class="h4 mb-3">Registro de interés</h2>
+                        <!-- Las etiquetas se asocian a sus campos con for e id. -->
+                        <form id="formulario" aria-describedby="aviso">
+                            <div class="mb-3">
+                                <label class="form-label" for="nombre">Nombre</label>
+                                <input class="form-control" id="nombre" type="text" maxlength="80" pattern=".*\S.*" title="Escribe al menos un carácter que no sea un espacio" placeholder="Ejemplo: Ana Pérez" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="correo">Correo electrónico</label>
+                                <input class="form-control" id="correo" type="email" maxlength="120" placeholder="ana@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="producto">Producto de interés</label>
+                                <select class="form-select" id="producto" required>
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="rojo-ocaso">Rojo Ocaso</option>
+                                    <option value="sombra">Antifaz Sombra</option>
+                                    <option value="pausa">Tapones Pausa</option>
+                                    <option value="ultima-luz">Lámpara Última Luz</option>
+                                    <option value="noche-total">Cortina Noche Total</option>
+                                    <option value="fondo-suave">Máquina Fondo Suave</option>
+                                    <option value="otro">Otro accesorio</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="mensaje">Consulta (opcional)</label>
+                                <textarea class="form-control" id="mensaje" rows="3" maxlength="300"></textarea>
+                            </div>
+                            <button class="btn btn-warning fw-semibold" id="simular" type="submit" disabled>Simular registro</button>
+                            <noscript><p class="mt-3 mb-0">Activa JavaScript para ver la simulación.</p></noscript>
+                        </form>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- El modal muestra el correo de ejemplo sin realizar ningún envío. -->
+    <div class="modal fade" id="modalRegistro" tabindex="-1" aria-labelledby="tituloRegistro">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloRegistro">Correo de confirmación simulado</h2>
+                    <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="alert alert-info">No se ha enviado ningún correo.</p>
+                    <p><strong>Para:</strong> <span class="text-break" id="vistaCorreo"></span></p>
+                    <p><strong>Asunto:</strong> Gracias por tu interés en Modo Noche</p>
+                    <p class="text-break" id="vistaMensaje"></p>
+                    <p class="mb-0 text-break" id="vistaConsulta" hidden></p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-black text-white text-center px-3 py-4">
+        <p class="mb-0">Modo Noche · Proyecto de Programación Aplicada II</p>
+    </footer>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="contacto.js"></script>
+</body>
+</html>

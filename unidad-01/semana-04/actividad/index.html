@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modo Noche | Accesorios para el descanso</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-body-tertiary d-flex flex-column min-vh-100">
+    <!-- El mismo menú se repite en las tres páginas. -->
+    <header>
+        <nav class="navbar navbar-expand-md bg-black border-bottom border-secondary py-3" data-bs-theme="dark" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Modo Noche</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto pt-2 pt-md-0">
+                        <li class="nav-item"><a class="nav-link active fw-semibold" href="index.html" aria-current="page">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1">
+        <section class="text-bg-dark bg-gradient py-5">
+            <div class="container">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-6">
+                        <p class="small text-uppercase fw-bold text-warning">Accesorios para el descanso</p>
+                        <h1 class="display-4 fw-bold">Menos luz.<br>Menos ruido.</h1>
+                        <p class="lead mb-4">Modo Noche reúne accesorios para bajar la luz, atenuar el ruido y preparar tu habitación antes de acostarte.</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a class="btn btn-warning fw-semibold" href="catalogo.html">Ver catálogo</a>
+                            <a class="btn btn-outline-light" href="contacto.html">Contáctanos</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="ratio ratio-4x3 overflow-hidden rounded-4 shadow">
+                            <img class="object-fit-cover" src="assets/imagenes/lampara.jpg" alt="Lámpara encendida sobre una mesa de noche junto a la cama">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container py-5">
+            <div class="alert alert-warning d-flex flex-wrap align-items-center justify-content-between gap-2 mb-0">
+                <p class="mb-0"><strong>Producto destacado:</strong> conoce los lentes rojos Rojo Ocaso.</p>
+                <a class="alert-link" href="catalogo.html#luz">Ver Rojo Ocaso</a>
+            </div>
+            <section class="mt-5">
+                <h2>Prepara tu noche</h2>
+                <p>Encuentra un accesorio según lo que quieras cambiar en tu habitación o en tu rutina.</p>
+                <!-- Las tarjetas pasan de una a dos y luego a tres por fila. -->
+                <div class="row g-3">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Luz</span>
+                                <h3 class="h5 card-title">Baja la intensidad</h3>
+                                <p class="card-text">Explora lentes de tinte rojo y lámparas tenues para el momento previo a acostarte.</p>
+                                <a href="catalogo.html#luz">Ver accesorios de luz</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <span class="badge bg-info-subtle text-info-emphasis mb-2">Ruido</span>
+                                <h3 class="h5 card-title">Atenúa el ruido</h3>
+                                <p class="card-text">Conoce los tapones de espuma y los equipos de sonido ambiental.</p>
+                                <a href="catalogo.html#ruido">Ver accesorios de ruido</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <span class="badge bg-primary-subtle text-primary-emphasis mb-2">Oscuridad</span>
+                                <h3 class="h5 card-title">Reduce la luz que entra</h3>
+                                <p class="card-text">Considera un antifaz o una cortina opaca si tu habitación recibe luz exterior.</p>
+                                <a href="catalogo.html#oscuridad">Ver accesorios de oscuridad</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-5 rounded-3 bg-primary-subtle text-primary-emphasis p-4">
+                <h2 class="h4">El ambiente también cuenta</h2>
+                <p class="mb-0">El <a href="https://www.nhlbi.nih.gov/es/health/sleep-deprivation/healthy-sleep-habits">NHLBI recomienda</a> mantener la habitación oscura, silenciosa y fresca, y evitar la luz artificial intensa antes de acostarse. Nuestros accesorios buscan facilitar esos hábitos; no son tratamientos para trastornos del sueño.</p>
+            </section>
+
+            <section class="mt-5">
+                <h2 class="mb-3">Preguntas frecuentes</h2>
+                <!-- Bootstrap abre y cierra las respuestas con data-bs-toggle. -->
+                <div class="accordion shadow-sm" id="preguntas">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta-lentes" aria-expanded="false" aria-controls="respuesta-lentes">¿Los lentes rojos garantizan un mejor sueño?</button>
+                        </h3>
+                        <div class="accordion-collapse collapse" id="respuesta-lentes" data-bs-parent="#preguntas">
+                            <div class="accordion-body">No. El tinte no indica cuánto filtra un lente y la evidencia sobre su efecto en el sueño no es concluyente.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta-contacto" aria-expanded="false" aria-controls="respuesta-contacto">¿Cómo puedo consultar por un producto?</button>
+                        </h3>
+                        <div class="accordion-collapse collapse" id="respuesta-contacto" data-bs-parent="#preguntas">
+                            <div class="accordion-body">Elige <strong>Consultar</strong> en el catálogo. El formulario seleccionará ese producto y podrás previsualizar un correo de confirmación simulado.</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-black text-white text-center px-3 py-4">
+        <p class="mb-0">Modo Noche · Proyecto de Programación Aplicada II</p>
+    </footer>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

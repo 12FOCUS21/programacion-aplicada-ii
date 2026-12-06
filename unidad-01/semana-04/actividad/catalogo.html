@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catálogo | Modo Noche</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body class="bg-body-tertiary d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-md bg-black border-bottom border-secondary py-3" data-bs-theme="dark" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Modo Noche</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto pt-2 pt-md-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link active fw-semibold" href="catalogo.html" aria-current="page">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5 flex-grow-1">
+        <div class="bg-primary-subtle text-primary-emphasis border border-primary-subtle rounded-4 p-4 p-md-5">
+            <p class="small text-uppercase fw-bold mb-2">Colección de lanzamiento</p>
+            <h1 class="display-5 fw-bold">Catálogo</h1>
+            <p class="lead">Accesorios para ajustar la luz y el ruido a tu rutina nocturna.</p>
+            <p class="small mb-0">Maqueta académica: imágenes y precios referenciales en soles. No se realizan ventas en este sitio.</p>
+        </div>
+
+        <section class="mt-4">
+            <h2 class="mb-3">Productos principales</h2>
+            <nav class="d-flex flex-wrap gap-2 mb-4" aria-label="Secciones del catálogo">
+                <a class="btn btn-outline-primary btn-sm rounded-pill" href="#luz">Luz</a>
+                <a class="btn btn-outline-primary btn-sm rounded-pill" href="#oscuridad">Oscuridad</a>
+                <a class="btn btn-outline-primary btn-sm rounded-pill" href="#ruido">Ruido</a>
+                <a class="btn btn-outline-secondary btn-sm rounded-pill" href="#mas-accesorios">Más accesorios</a>
+            </nav>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" id="luz">
+                    <article class="card h-100 border-danger-subtle shadow-sm overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img class="object-fit-cover" src="assets/imagenes/lentes.jpg" alt="Lentes redondos con cristales rojos sobre una mesa de madera">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge text-bg-danger mb-2">Destacado · Luz</span>
+                            <h3 class="h5 card-title">Rojo Ocaso</h3>
+                            <p class="card-text">Lentes de tinte rojo para usar en casa antes de acostarte. El color no indica cuánto filtran ni garantiza que mejoren el sueño.</p>
+                        </div>
+                        <div class="card-footer bg-white d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <strong>S/ 79.90</strong><a class="btn btn-warning btn-sm fw-semibold" href="contacto.html?producto=rojo-ocaso" aria-label="Consultar por Rojo Ocaso">Consultar</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4" id="oscuridad">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="ratio ratio-4x3 bg-body-secondary">
+                            <img class="object-fit-contain" src="assets/imagenes/antifaz.jpg" alt="Antifaz para cubrir los ojos al dormir">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge bg-primary-subtle text-primary-emphasis mb-2">Oscuridad</span>
+                            <h3 class="h5 card-title">Antifaz Sombra</h3>
+                            <p class="card-text">Antifaz de tela con banda para cubrir los ojos. Una opción para llevar de viaje o usar si entra luz por la ventana.</p>
+                        </div>
+                        <div class="card-footer bg-white d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <strong>S/ 29.90</strong><a class="btn btn-outline-dark btn-sm" href="contacto.html?producto=sombra" aria-label="Consultar por Antifaz Sombra">Consultar</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4" id="ruido">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="ratio ratio-4x3 bg-body-secondary">
+                            <img class="object-fit-contain" src="assets/imagenes/tapones.jpg" alt="Foto comparativa de tapones de espuma y tapones con banda">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge bg-info-subtle text-info-emphasis mb-2">Ruido</span>
+                            <h3 class="h5 card-title">Tapones Pausa</h3>
+                            <p class="card-text">Tapones de espuma suave para atenuar el ruido ambiental. No eliminan todos los sonidos. La foto muestra dos tipos de tapones.</p>
+                        </div>
+                        <div class="card-footer bg-white d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <strong>S/ 14.90</strong><a class="btn btn-outline-dark btn-sm" href="contacto.html?producto=pausa" aria-label="Consultar por Tapones Pausa">Consultar</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img class="object-fit-cover" src="assets/imagenes/lampara.jpg" alt="Lámpara que ilumina con luz cálida una mesa de noche">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Luz</span>
+                            <h3 class="h5 card-title">Lámpara Última Luz</h3>
+                            <p class="card-text">Lámpara de mesa con iluminación cálida y tenue para preparar la habitación sin encender la luz principal.</p>
+                        </div>
+                        <div class="card-footer bg-white d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <strong>S/ 89.90</strong><a class="btn btn-outline-dark btn-sm" href="contacto.html?producto=ultima-luz" aria-label="Consultar por Lámpara Última Luz">Consultar</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img class="object-fit-cover" src="assets/imagenes/cortina.jpg" alt="Vista referencial de una habitación con cortinas junto a la cama">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge bg-primary-subtle text-primary-emphasis mb-2">Oscuridad</span>
+                            <h3 class="h5 card-title">Cortina Noche Total</h3>
+                            <p class="card-text">Cortina opaca pensada para reducir la luz de la calle. Mide la ventana antes de elegir el tamaño.</p>
+                        </div>
+                        <div class="card-footer bg-white d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <strong>S/ 109.90</strong><a class="btn btn-outline-dark btn-sm" href="contacto.html?producto=noche-total" aria-label="Consultar por Cortina Noche Total">Consultar</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img class="object-fit-contain bg-body-secondary" src="assets/imagenes/sonidos.jpg" alt="Foto referencial de una máquina de ruido blanco">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge bg-info-subtle text-info-emphasis mb-2">Ruido</span>
+                            <h3 class="h5 card-title">Máquina Fondo Suave</h3>
+                            <p class="card-text">Equipo compacto que reproduce un sonido constante de fondo. Está pensado para acompañar la rutina a volumen bajo.</p>
+                        </div>
+                        <div class="card-footer bg-white d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <strong>S/ 119.90</strong><a class="btn btn-outline-dark btn-sm" href="contacto.html?producto=fondo-suave" aria-label="Consultar por Máquina Fondo Suave">Consultar</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-5" id="mas-accesorios">
+            <h2>Más accesorios</h2>
+            <div class="table-responsive rounded-3 border shadow-sm">
+                <table class="table table-striped table-bordered align-middle mb-0">
+                    <caption class="visually-hidden">Otros accesorios agrupados por categoría</caption>
+                    <thead class="table-dark"><tr><th scope="col">Categoría</th><th scope="col">Opciones</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Luz</th><td>Lentes ámbar, luces nocturnas y cortinas portátiles.</td></tr>
+                        <tr><th scope="row">Ruido</th><td>Tapones reutilizables, estuches y bandas con altavoces planos.</td></tr>
+                        <tr><th scope="row">Comodidad</th><td>Almohadas de distintas alturas, fundas suaves, sábanas ligeras y cobijas transpirables.</td></tr>
+                        <tr><th scope="row">Rutina y viajes</th><td>Despertadores de luz gradual, diarios de sueño y kits de viaje.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black text-white text-center px-3 py-4">
+        <p class="mb-0">Modo Noche · Proyecto de Programación Aplicada II</p>
+        <a class="link-light small" href="https://github.com/12FOCUS21/STARTUP-modo-noche#fuentes-de-las-im%C3%A1genes">Fuentes del proyecto</a>
+    </footer>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
